@@ -1,0 +1,12 @@
+#
+#
+#
+export MULLE_SOURCETREE_CONFIG_NAME_MULLE_UIOS="glfw-metal"
+
+
+#
+#
+#
+export MULLE_SOURCETREE_CONFIG_NAME_MULLE_GLFW="macos"
+
+
